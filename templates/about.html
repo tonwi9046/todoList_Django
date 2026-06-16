@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}
+About
+{% endblock %}
+
+{% block content %}
+
+<h2>About This Project</h2>
+
+<p>{{ description|upper }}</p>
+
+<ul>
+{% for feature in features %}
+    <li>{{ feature }}</li>
+{% endfor %}
+</ul>
+
+{% if features %}
+    <p>Features Available!</p>
+{% endif %}
+
+{% endblock %}

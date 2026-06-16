@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+
+<h2>{{ page_title }}</h2>
+
+<p>
+Date:
+{{ current_date|date:"F d, Y" }}
+</p>
+
+<h3>Tasks</h3>
+
+<ul>
+{% for task in tasks %}
+    <li>{{ task|title }}</li>
+{% endfor %}
+</ul>
+
+{% endblock %}
